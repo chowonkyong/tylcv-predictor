@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "TYLCV Cluster and Strain Predictor"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Choi"
+    given-names: "Hoseong"
+  - family-names: "Lee"
+    given-names: "Bong Choon"
+  - family-names: "Cho"
+    given-names: "Won Kyong"
+version: 1.0.0
+date-released: 2026-12-31
+license: MIT
+keywords:
+  - Tomato yellow leaf curl virus
+  - cluster assignment
+  - strain assignment
+  - k-mer
+  - Streamlit
